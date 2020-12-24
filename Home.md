@@ -1,6 +1,6 @@
-Welcome to the Zippo Wiki!
+#Welcome to the Zippo Wiki!
 
-### Table of Contents
+## Table of Contents
 #### Installation
 * [Building the Zippo Utility](https://github.com/rillk500/zippo/wiki/Building-the-Zippo-Utility)
 #### The Basics
