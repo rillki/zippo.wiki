@@ -9,6 +9,4 @@
 * [Compressing a file(s)](https://github.com/rillk500/zippo/wiki/Compressing-a-file(s))
 * [Decompressing a ZIP file](https://github.com/rillk500/zippo/wiki/Decompressing-a-ZIP-file)
 
-If you have any questions or suggestions, write me an email: rillk500@gmail.com.
-
 
