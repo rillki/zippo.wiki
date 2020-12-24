@@ -1,12 +1,12 @@
 # Welcome to the Zippo Wiki!
 
 ## Table of Contents
-#### Installation
+### Installation
 * [Building the Zippo Utility](https://github.com/rillk500/zippo/wiki/Building-the-Zippo-Utility)
-#### The Basics
+### The Basics
 * [Zippo commands and default configurations](https://github.com/rillk500/zippo/wiki/Zippo-commands-and-default-configurations)
-#### Usage
-* 
+### Usage
+* [Compressing a file(s)](https://github.com/rillk500/zippo/wiki/Compressing-a-file(s))
 * 
 
 If you have any questions or suggestions, write me an email: rillk500@gmail.com.
