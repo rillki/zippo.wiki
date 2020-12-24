@@ -21,7 +21,7 @@ The `zip` command is used to tell Zippo what to do. It can take 3 values:
 * `n` - decompress/unzip the file
 * `ls` - list contents of a ZIP file without unzipping it
 
-If `zip` is not provided, `y` is used by default. 
+If `zip` is not provided, `zip=y` is used by default. 
 
 #### Command `ignore`
 Use `ignore` to tell Zippo which files to exclude when compressing all files in a directory. The default value is `ignore=none`.
