@@ -1,4 +1,4 @@
-#Welcome to the Zippo Wiki!
+# Welcome to the Zippo Wiki!
 
 ## Table of Contents
 #### Installation
