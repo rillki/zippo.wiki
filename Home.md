@@ -8,5 +8,5 @@
 ### Usage
 * [Compressing a file(s)](https://github.com/rillk500/zippo/wiki/Compressing-a-file(s))
 * [Decompressing a ZIP file](https://github.com/rillk500/zippo/wiki/Decompressing-a-ZIP-file)
-
+* [Listing ZIP file contents](https://github.com/rillk500/zippo/wiki/Listing-ZIP-file-contents)
 
