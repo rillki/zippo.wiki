@@ -1,11 +1,11 @@
 Zippo has 6 commands in total. If some command is not provided or skipped by the user, then the default value is used. 
 
-The following commands are used:
-1. `name`
-2. `path`
-3. `file`
-4. `zip`
-5. `ignore`
+Here is the full list of available commands:
+1. `name=zipName`
+2. `path=/Desktop/files/`
+3. `file=file1|file2|...|fileX`
+4. `zip=y`
+5. `ignore=file3`
 6. `all`
 
 ## Defaults
@@ -22,6 +22,9 @@ The `zip` command is used to tell Zippo what to do. It can take 3 values:
 * `ls` - list ZIP file contents
 
 If `zip` is not provided, `y` is used by default. 
+
+#### Command `ignore`
+Use `ignore` to tell Zippo which files to exclude when compressing all files in a directory. 
 
 
 
