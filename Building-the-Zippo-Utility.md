@@ -20,4 +20,4 @@ dmd -of=zippo main.d zippo.d ziputil.d
 Replace `dmd` in `Makefile` with your compiler. 
 
 ### In case of errors
-It should build Zippo without any errors. If any errors occur, let me know. Either create an issue on GitHub send me an email on rillk500@gmail.com.
+It should build Zippo without any errors. If any errors occur, let me know. Either create an issue on GitHub or send me an email at rillk500@gmail.com.
