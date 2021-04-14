@@ -15,7 +15,7 @@ Just type:
 ```D
 make
 ```
-If your are using a different compiler, replace `dmd` in `Makefile` with your compiler.
+If you are using a different compiler, replace `dmd` in `Makefile` with your compiler.
 
 ### Building using `DMD`
 ```
