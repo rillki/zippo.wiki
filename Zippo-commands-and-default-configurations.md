@@ -1,32 +1,33 @@
-Zippo has 6 commands in total. If some command is not provided or skipped by the user, then the default value is used. 
+Zippo has 4 commands and 5 options in total. A command must be specified. If an option, on the other hand, is not provided or skipped by the user, then the default value is used. 
+```
+USAGE: zippo [command] [options]
 
-# outdated
+COMMANDS:
+        zip             compresses a file(s)
+        unzip           decompresses a zip file
+        list            lists zip file contents
+        help            display available options and exit
 
-Here is the full list of available commands:
-1. `name=zipName`
-2. `path=/Desktop/files/`
-3. `file=file1|file2|...|fileX`
-4. `zip=y`
-5. `ignore=file3`
-6. `all`
+OPTIONS:
+        -v, --verbose   verbose output
+        -f, --files     (un)zip selected files, e.g.: -f=file1,file2,...,fileX
+        -n, --name      zipfile name, e.g.: -n=file.zip
+        -p, --path      path to files, which should be (de)compressed, e.g.: -p=someFolder/anotherFolder
+        -i, --ignore    exclude files from (de)compression, e.g.: -i=file.jpg,...,mymovie.mp4
+```
 
-## Default configuration
-#### Command `name`
-Assign ZIP file name using the `name` command. If `name` is not provided, then `ZIP_FILE` is used by default.
+Defaults:
+```
+--path=current_working_directory
+```
+```
+--files=none
+```
+```
+--name=archive.zip
+```
+```
+--ignore=none
+```
 
-#### Command `path`
-Use `path` variable to tell Zippo where is the file(s). If `path` is not provided, then the current working directory is used. 
-
-#### Command `zip`
-The `zip` command is used to tell Zippo what to do. It can take 3 values:
-* `y` - compress the file
-* `n` - decompress/unzip the file
-* `ls` - list contents of a ZIP file without unzipping it
-
-If `zip` is not provided, `zip=y` is used by default. 
-
-#### Command `ignore`
-Use `ignore` to tell Zippo which files to exclude when compressing all files in a directory. The default value is `ignore=none`.
-
-#### Command `all`
-The `all` command uses the default configurations discussed earlier. 
+If you need verbose output to see the progress, append `-v` or `--verbose` at the end.
