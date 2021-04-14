@@ -23,6 +23,3 @@ dmd -of=zippo source/*
 ```
 
 Replace `dmd` with the D compiler you have installed on your system. It will produce an executable called `zippo`, add it to your `PATH` on your system.
-
-### In case of errors
-It should build Zippo without any errors. If any errors occur, let me know. Either create an issue on GitHub or send me an email at rill.ki@yahoo.com.
