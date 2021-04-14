@@ -9,7 +9,7 @@ Read more about Zippo commands and the default configurations [here](https://git
 
 ### Extracting the specified file(s) only
 ```D
-zippo unzip path/to/myzipfile.zip --file=file1.pdf,mymovie.mp4
+zippo unzip path/to/myzipfile.zip --files=file1.pdf,mymovie.mp4
 ```
 In this case `file1.pdf` and `mymovie.mp4` will be extracted from the ZIP file. 
 
