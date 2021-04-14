@@ -15,7 +15,7 @@ It will zip mymovie.mp4 into `archive.zip`. You can set a different name using `
 
 ## 3. Compressing a several files in a directory
 ```D
-zippo zip --name=myzipfile.zip --path=/Desktop/files/ --file=file1.docx,file2.pdf,file3.wav
+zippo zip --name=myzipfile.zip --path=/Desktop/files/ --files=file1.docx,file2.pdf,file3.wav
 ```
 Use the `","` coma character to separate file names that you would like to compress. 
 
