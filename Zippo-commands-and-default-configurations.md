@@ -1,4 +1,4 @@
-Zippo has 4 commands and 5 options in total. A command must be specified. If an option, on the other hand, is not provided or skipped by the user, then the default value is used. 
+Zippo has 4 commands and 5 options in total. A command must be specified. If an option is not provided or skipped by the user, then the default value is used. 
 ```
 USAGE: zippo [command] [options]
 
