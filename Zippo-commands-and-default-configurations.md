@@ -1,5 +1,7 @@
 Zippo has 6 commands in total. If some command is not provided or skipped by the user, then the default value is used. 
-#outdated
+
+# outdated
+
 Here is the full list of available commands:
 1. `name=zipName`
 2. `path=/Desktop/files/`
