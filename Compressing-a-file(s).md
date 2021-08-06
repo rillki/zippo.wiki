@@ -6,7 +6,7 @@ zippo zip
 ```
 Add `--path=...` (`-p=...`) to tell `Zippo` what folder contents to zip.
 
-Read more about Zippo commands and the default configurations [here](https://github.com/rillk500/zippo/wiki/Zippo-commands-and-default-configurations). 
+Read more about Zippo commands and the default configurations [here](https://github.com/rillki/zippo/wiki/Zippo-commands-and-default-configurations). 
 
 ## 2. Compressing a file
 ```D
