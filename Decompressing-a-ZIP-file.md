@@ -5,7 +5,7 @@ With Zippo you can unzip the entire zip file or extract only the files you need.
 zippo unzip path/to/myzipfile.zip
 ```
 
-Read more about Zippo commands and the default configurations [here](https://github.com/rillk500/zippo/wiki/Zippo-commands-and-default-configurations). 
+Read more about Zippo commands and the default configurations [here](https://github.com/rillki/zippo/wiki/Zippo-commands-and-default-configurations). 
 
 ### Extracting the specified file(s) only
 ```D
